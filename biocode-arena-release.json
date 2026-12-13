@@ -1,0 +1,265 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d6ca470adbb55ccdfc3bb63eb7683910a0ed7c7941a51a9d971be94fc9af4ab3",
+  "asset_tag": "source-d6ca470adbb55ccdfc3bb63eb7683910a0ed7c7941a51a9d971be94fc9af4ab3",
+  "bench": "msa",
+  "entries": [
+    {
+      "asset": false,
+      "bytes": 14519,
+      "mode": "100644",
+      "path": "NOTES.md",
+      "sha256": "d3740285701254f77e5b331b61a1319b2cfcf9364e2765bc11f1faa08df6eea3"
+    },
+    {
+      "asset": false,
+      "bytes": 11547,
+      "mode": "100644",
+      "path": "backbone.h",
+      "sha256": "d3393a19736daeca5c15f0c851ac6b998cbe0f2e601af883b906dc499557e9e3"
+    },
+    {
+      "asset": false,
+      "bytes": 5129,
+      "mode": "100644",
+      "path": "band.h",
+      "sha256": "ed54414298ab2f05a48cef60c72da16bb95c590775eb23f72503a11245b30492"
+    },
+    {
+      "asset": false,
+      "bytes": 7282,
+      "mode": "100644",
+      "path": "base.h",
+      "sha256": "f57a7c1d0be7c5414bf4f900b51f28e5ca7dfabafc4b6cba6e3ed3469c106952"
+    },
+    {
+      "asset": false,
+      "bytes": 313,
+      "mode": "100755",
+      "path": "build.sh",
+      "sha256": "f178c68cba44fec1e878c8045482dbfa62000b4ff33116f1b258aedf8c322bfa"
+    },
+    {
+      "asset": false,
+      "bytes": 3256,
+      "mode": "100644",
+      "path": "column_model.h",
+      "sha256": "4d2f45225d9f4e8490c1ce202f48e2d797c2a9dbf7dc853e7c6f47285cb3873a"
+    },
+    {
+      "asset": false,
+      "bytes": 80072,
+      "mode": "100644",
+      "path": "confidence.dat",
+      "sha256": "3e09354d0c12ed9c3ddffca9a5f0813e0b296584572a637ded6eaf2437f8c140"
+    },
+    {
+      "asset": false,
+      "bytes": 8073,
+      "mode": "100644",
+      "path": "consistency.h",
+      "sha256": "cb40c3a00eaf3716f97884e6a2207cbf0af6741ede59871c79ce91ef8d4667be"
+    },
+    {
+      "asset": true,
+      "bytes": 2731224,
+      "mode": "100644",
+      "path": "context.crf.gz",
+      "sha256": "850a29a2bb6bea8b807fc99bc56f25d42f6bdf7b8e2db0e7bdeb55119ca952a1"
+    },
+    {
+      "asset": false,
+      "bytes": 2404,
+      "mode": "100644",
+      "path": "context.h",
+      "sha256": "6b44b678f217de8e99247b68a29f8b8a519f7813f3eb900434ccafd348fc7466"
+    },
+    {
+      "asset": false,
+      "bytes": 9186,
+      "mode": "100644",
+      "path": "encoder.h",
+      "sha256": "8c346d98c63081fb7442d18d8ed43cf8e16c9c1dc3bed67e161d4bca26739945"
+    },
+    {
+      "asset": true,
+      "bytes": 585021298,
+      "mode": "100644",
+      "path": "encoder.q8.gz",
+      "sha256": "856641ff80d8a8e901c6b247d0a0b7a77ee7312eca55f18ee8e99d8664984977"
+    },
+    {
+      "asset": false,
+      "bytes": 7925,
+      "mode": "100644",
+      "path": "export_parameters.py",
+      "sha256": "dff0385ced3a4b533a59b130f6f9be730031223ed86b9c5fe771af1d76b86600"
+    },
+    {
+      "asset": false,
+      "bytes": 3994,
+      "mode": "100644",
+      "path": "features.h",
+      "sha256": "a5c7ec8c8e6bdaf0bd2b9df01e4c90c0e17d92b9344965c20cb7f0d8b52f949a"
+    },
+    {
+      "asset": false,
+      "bytes": 1916,
+      "mode": "100644",
+      "path": "fragments.h",
+      "sha256": "e4043cb9feb73220e51e7cd3fd6cba48fda45200ba1a4833609aa6f5b1b323c7"
+    },
+    {
+      "asset": true,
+      "bytes": 1947056,
+      "mode": "100644",
+      "path": "frame.dat",
+      "sha256": "6be229317c128f7c75fc0340def2932f8a51a4a9abe759ba70fd6bddcf173f08"
+    },
+    {
+      "asset": false,
+      "bytes": 9601,
+      "mode": "100644",
+      "path": "frames.h",
+      "sha256": "afb798d0b1c6b5b7635d29b40826573a10573ccf7b8870a9206e1e02cc0f6b9d"
+    },
+    {
+      "asset": false,
+      "bytes": 3522,
+      "mode": "100644",
+      "path": "geometry_probe.h",
+      "sha256": "f6da36054c0aa2bffb6e4312bdc4cf1054b83736cb520457105e4160de32a7b1"
+    },
+    {
+      "mode": "040000",
+      "path": "licenses"
+    },
+    {
+      "asset": false,
+      "bytes": 35918,
+      "mode": "100644",
+      "path": "licenses/ContextModel.txt",
+      "sha256": "a5cc170067a55bf5adf18636baefb122ec922d182e82832eb3d520484cc49979"
+    },
+    {
+      "asset": false,
+      "bytes": 1088,
+      "mode": "100644",
+      "path": "licenses/Meta-ESM.txt",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "asset": false,
+      "bytes": 4937,
+      "mode": "100644",
+      "path": "long_pairs.h",
+      "sha256": "d329b79961195c8c4d3c2ed9efda4ceb0858500516276a8635f7713c62a38b3b"
+    },
+    {
+      "asset": false,
+      "bytes": 6828,
+      "mode": "100644",
+      "path": "main.cpp",
+      "sha256": "49e793d710587e888b006c7138bacd7194f261fce80143917ee39e7236885bd5"
+    },
+    {
+      "asset": false,
+      "bytes": 1525,
+      "mode": "100644",
+      "path": "mapped.h",
+      "sha256": "089204ccd8863063ee66a98290a0d30cff442fef4596d97fd32d4e973bb7761d"
+    },
+    {
+      "asset": false,
+      "bytes": 6583,
+      "mode": "100644",
+      "path": "neural.h",
+      "sha256": "9e421362a940867cbe17baf6418de7508a1b6e45e681296814c45e3e16edc2cd"
+    },
+    {
+      "asset": false,
+      "bytes": 8100,
+      "mode": "100644",
+      "path": "pairs.h",
+      "sha256": "697b826dab95ddb9840cbab19a7b47dba804bdd8fa5d2a0c958488d5163acd03"
+    },
+    {
+      "asset": false,
+      "bytes": 712,
+      "mode": "100644",
+      "path": "prediction.h",
+      "sha256": "f285cf95822b7406900669a8e776d1090201bd99e0a516da5fe6f8936645b95e"
+    },
+    {
+      "asset": false,
+      "bytes": 1850,
+      "mode": "100644",
+      "path": "prepare_data.py",
+      "sha256": "c9d0c84db1665bd140cc50e7aac103cdbd7e4604a8861b7e239d50bb0a087f78"
+    },
+    {
+      "asset": true,
+      "bytes": 1871508,
+      "mode": "100644",
+      "path": "probe.dat",
+      "sha256": "21e476c0ec56580cc69b133f538a25178c73262731469df300b6157702aced86"
+    },
+    {
+      "asset": false,
+      "bytes": 159,
+      "mode": "100755",
+      "path": "run.sh",
+      "sha256": "7d135d22d9cd4e499c9bb18ad878ea67060496a4028e6bc3cbe5c80df2df7d3c"
+    },
+    {
+      "asset": false,
+      "bytes": 3281,
+      "mode": "100644",
+      "path": "similarity.h",
+      "sha256": "64a80d9dab31e34912bc9cca06b6d01da910893d59e9970e012c23a5c1895cea"
+    },
+    {
+      "asset": false,
+      "bytes": 10033,
+      "mode": "100644",
+      "path": "spatial_fit.h",
+      "sha256": "aa705b38c5ccaa8469f6f23aed908e15626c32967520fdcb1bd7051272f8ec5a"
+    },
+    {
+      "asset": false,
+      "bytes": 1861,
+      "mode": "100644",
+      "path": "spatial_scores.h",
+      "sha256": "9212801ca69c42ca91f5cd0a399b5db4d1bdd3b1bd0c01abd6f5283a531daaed"
+    },
+    {
+      "asset": false,
+      "bytes": 10693,
+      "mode": "100644",
+      "path": "structure_search.h",
+      "sha256": "d529541111150daa1b3b7cc22863f8c33a257728e21f2d53d3a04fca3681a2f9"
+    },
+    {
+      "asset": false,
+      "bytes": 39,
+      "mode": "100644",
+      "path": "tool.json",
+      "sha256": "da298b2e010d8e006c51c4cf8cff3168377166309e5abe74cbb82a7cdf5a63c7"
+    }
+  ],
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.169.0",
+    "context": "none",
+    "development_id": "20261117T224449961838_msa_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "7d8832be15e811091e0ece7490b4718a3f223157fb16058a0e7e567ad3017117",
+    "mode": "agent",
+    "model": "gpt-6.2-astra",
+    "prompt_sha256": "96484ea5f852aa79d392e078fbfb4464862f70deb74f6bfda960f349910221dd",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 2,
+  "software": "RillAlign"
+}
